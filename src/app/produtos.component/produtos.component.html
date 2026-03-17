@@ -1,0 +1,29 @@
+<div class="page">
+  <div class="header">
+    <h1>Produtos</h1>
+    <span class="total">{{ produtos.length }} itens</span>
+  </div>
+
+  <table class="tabela">
+    <thead>
+      <tr>
+        <th class="col-id">ID</th>
+        <th>Nome</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let produto of produtos">
+        <td class="col-id">
+          <a [routerLink]="['/sobre', produto.id]" class="link-id">
+            {{ produto.id }}
+          </a>
+        </td>
+        <td>
+          <a [routerLink]="['/sobre', produto.id]" class="link-nome">
+            {{ produto.nome }}
+          </a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
