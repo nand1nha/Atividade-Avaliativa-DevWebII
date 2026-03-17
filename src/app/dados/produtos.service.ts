@@ -5,9 +5,9 @@ import { Injectable } from '@angular/core';
 })
 export class ProdutosService {
   produtos = [
-    { id: 1, nome: 'Teclado Mecânico', descricao: 'Teclado com switches red, RGB e estrutura em alumínio.' },
-    { id: 2, nome: 'Mouse Gamer', descricao: 'Mouse óptico 16.000 DPI com 7 botões programáveis.' },
-    { id: 3, nome: 'Monitor 4K', descricao: 'Monitor 27" com resolução 4K com taxa de 144Hz e HDR600.' },
+    { id: 1, nome: 'Teclado Mecânico',           descricao: 'Teclado com switches red, RGB e estrutura em alumínio.' },
+    { id: 2, nome: 'Mouse Gamer',                descricao: 'Mouse óptico 16.000 DPI com 7 botões programáveis.' },
+    { id: 3, nome: 'Monitor 4K',                 descricao: 'Monitor 27" com resolução 4K com taxa de 144Hz e HDR600.' },
     { id: 4,  nome: 'Headset Surround 7.1',      descricao: 'Headset com som surround virtual 7.1, drivers de 50mm e microfone com cancelamento de ruído.' },
     { id: 5,  nome: 'SSD NVMe 1TB',              descricao: 'SSD NVMe PCIe 4.0 com leitura de até 7.000 MB/s e escrita de 6.500 MB/s.' },
     { id: 6,  nome: 'Webcam Full HD 1080p',      descricao: 'Webcam com resolução Full HD, 30fps, autofoco automático e microfone estéreo embutido.' },
